@@ -1,3 +1,6 @@
+#File is used to extract data from the API and save it to a JSON file
+
+
 # Import requests and json for making HTTP requests and handling JSON data
 import requests
 import json
